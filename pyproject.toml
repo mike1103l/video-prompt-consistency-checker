@@ -1,0 +1,6 @@
+[project]
+name = "video-prompt-consistency-checker"
+version = "0.1.0"
+description = "MCP server that checks AI-video shot prompts for continuity drift (EN+ZH, deterministic rules)"
+requires-python = ">=3.11"
+dependencies = []

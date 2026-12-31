@@ -1,0 +1,14 @@
+version: 1
+name: video-prompt-consistency-checker
+description: |
+  Check AI-video shot prompts for continuity drift (character, outfit, scene,
+  lighting) and get corrected prompts with a continuity lock clause.
+  English + Chinese, deterministic rules, no model calls.
+runtime: python
+entry: server.py
+build:
+  install: "true"
+startCommand:
+  type: stdio
+  command: python3 server.py
+# Pricing is configured in the MCPize Dashboard, not in this file.
